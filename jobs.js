@@ -323,7 +323,6 @@ const jobsData = {
             "Willingness to contribute on an ongoing, flexible schedule"
         ]
     },
-
     
     "Image Collection": {
         "Description": "Join Rilith to help build high-quality image datasets for AI and machine learning. Contributors in India will collect authentic photos of handwritten text in Bangla, Gujarati, Odia, Punjabi, Kannada, Malayalam, Telugu, Tamil, and Urdu. Using an Apple device, you will capture Live Photos of existing handwritten content, such as cards, letters, notes, recipes, and forms. No prior experience is required, but recordings must follow the project guidelines and protect personal information.",
@@ -349,6 +348,33 @@ const jobsData = {
             "Ability to collect varied handwriting styles, writing tools, and paper types",
             "Attention to detail when capturing and submitting images",
             "Willingness to contribute on a flexible schedule"
+        ]
+    },
+    
+    "Medical Imaging Annotation": {
+        "Description": "Rilith India is onboarding qualified medical professionals for a remote, flexible medical imaging annotation project involving X-rays, CT scans, and MRI scans to support AI training. As a contributor, you will review radiology reports, identify reported findings, locate the corresponding areas in DICOM medical images, and annotate them using the designated annotation tool. Selection is subject to credential verification and project requirements. Continuous work is not guaranteed.",
+        "Job Type": "Freelance / Flexible",
+        "Location": "Remote (India)",
+        "Key Responsibilities": [
+            "Review medical scan reports and understand the reported findings",
+            "Identify reported findings and locate the corresponding areas in DICOM medical images",
+            "Draw circles around identified findings using the designated annotation tool",
+            "Work with X-rays, CT scans, and MRI scans according to project requirements",
+            "Follow project-specific guidelines and maintain high annotation accuracy",
+            "Complete project-specific onboarding and training"
+        ],
+        "Required Skills and Qualifications": [
+            "Must hold an MD in Radiodiagnosis or a DNB in Radiodiagnosis",
+            "Strong understanding of radiology reports and medical terminology",
+            "Knowledge of medical imaging and human anatomy",
+            "Basic computer skills and attention to detail",
+            "Willingness to complete project-specific onboarding and training",
+            "Willingness to undergo credential verification before receiving project access"
+        ],
+        "Preferred Qualifications": [
+            "Attention to detail when reviewing medical images and identifying reported findings",
+            "Ability to follow annotation guidelines and maintain consistent quality",
+            "Familiarity with DICOM medical images and digital annotation tools"
         ]
     },
 
